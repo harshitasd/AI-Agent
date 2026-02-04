@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "LJI41Yq3bhb10UzyEw9F1QSqdzhXOGSOtNbeDiEw2qQ=",
+  "Source": "ChatAgent.Api",
+  "BasePath": "_content/ChatAgent.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
